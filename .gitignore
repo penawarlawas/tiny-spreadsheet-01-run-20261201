@@ -1,0 +1,4 @@
+BRIEF.md
+out/
+*.log
+node_modules/
